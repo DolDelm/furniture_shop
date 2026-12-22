@@ -45,4 +45,3 @@ $env:TEST_DB_USER = 'postgre'
 $env:TEST_DB_PASSWORD = Get-Content "$env:LOCALAPPDATA\FormaStore\app.password"
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\build.ps1
 ```
-
